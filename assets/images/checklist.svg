@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW X7 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="0.166661in" height="0.166661in" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 167 167"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+
+    .str0 {stroke:#EB8B1A;stroke-width:6.94488}
+    .str1 {stroke:#EB8B1A;stroke-width:9.99606;stroke-linecap:round}
+    .fil0 {fill:none}
+
+  </style>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <ellipse class="fil0 str0" cx="26" cy="26" rx="14" ry="15"/>
+  <ellipse class="fil0 str0" cx="25" cy="81" rx="14" ry="15"/>
+  <ellipse class="fil0 str0" cx="26" cy="137" rx="14" ry="15"/>
+  <line class="fil0 str1" x1="68" y1="25" x2="149" y2= "25" />
+  <line class="fil0 str1" x1="69" y1="81" x2="149" y2= "81" />
+  <line class="fil0 str1" x1="68" y1="138" x2="149" y2= "138" />
+ </g>
+</svg>
